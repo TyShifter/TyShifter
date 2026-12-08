@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**TyShifter/TyShifter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# TyShifter
 
-Here are some ideas to get you started:
+### Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning, building and evolving through code.
+
+---
+
+## About Me
+
+Hello! I'm TyShifter, an aspiring software developer
+focused on learning programming and building my own projects.
+
+I'm currently developing my skills in programming,
+problem-solving and software development.
+
+## Technologies I'm Learning
+
+- Python
+- HTML
+- CSS
+- JavaScript
+
+## Areas of Interest
+
+- Web Development
+- Application Development
+- Automation
+- Software Development
+
+## Projects
+
+This section will showcase my programming projects,
+experiments and personal developments.
+
+## Goals
+
+- Build a strong programming foundation.
+- Develop practical projects.
+- Improve problem-solving skills.
+- Become a professional software developer.
+
+---
+
+*Learning every day. Building one project at a time.*
